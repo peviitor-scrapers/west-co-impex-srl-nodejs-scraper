@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, SAT CRIŞENI COM. CRIŞENI,  , NR.1 |
 | Website | [https://www.westcompany.ro](https://www.westcompany.ro) |
 | Careers | [https://www.westcompany.ro/cariere/](https://www.westcompany.ro/cariere/) |
-| Last Scraped | 2026-11-14 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (9)
+## Current Job Listings (6)
 
-_Generated: 2026-11-14T15:02:36.500Z_
+_Generated: 2026-12-04T06:33:28.548Z_
 
 ### CONSTRUIEȘTE VIITORUL LA WEST&CO
 
@@ -50,22 +50,4 @@ _Generated: 2026-11-14T15:02:36.500Z_
 
 - **URL:** [https://www.westcompany.ro/cariere/#r-m-i-la-curent](https://www.westcompany.ro/cariere/#r-m-i-la-curent)
 - **Location:** România
-- **Status:** scraped
-
-### INGINER PRODUCTIE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3428092](https://mediere.anofm.ro/app/module/mediere/job/3428092)
-- **Location:** CRISENI
-- **Status:** scraped
-
-### LACATUS MECANIC
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3428061](https://mediere.anofm.ro/app/module/mediere/job/3428061)
-- **Location:** CRISENI
-- **Status:** scraped
-
-### MUNCITOR NECALIFICAT LA DEMOLAREA CLADIRILOR, CAPTUSELI ZIDARIE, PLACI MOZAIC, FAIANTA, GRESIE, PARCHET
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3428049](https://mediere.anofm.ro/app/module/mediere/job/3428049)
-- **Location:** CRISENI
 - **Status:** scraped
