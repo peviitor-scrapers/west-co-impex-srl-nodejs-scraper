@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, SAT CRIŞENI COM. CRIŞENI,  , NR.1 |
 | Website | [https://www.westcompany.ro](https://www.westcompany.ro) |
 | Careers | [https://www.westcompany.ro/cariere/](https://www.westcompany.ro/cariere/) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
 ## Current Job Listings (6)
 
-_Generated: 2026-12-07T17:50:42.715Z_
+_Generated: 2026-12-08T17:25:10.906Z_
 
 ### CONSTRUIEȘTE VIITORUL LA WEST&CO
 
