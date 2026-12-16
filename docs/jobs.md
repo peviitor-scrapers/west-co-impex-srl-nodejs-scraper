@@ -12,9 +12,9 @@
 | Careers | [https://www.westcompany.ro/cariere/](https://www.westcompany.ro/cariere/) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (6)
+## Current Job Listings (7)
 
-_Generated: 2026-12-16T01:43:05.671Z_
+_Generated: 2026-12-16T16:28:14.910Z_
 
 ### CONSTRUIEȘTE VIITORUL LA WEST&CO
 
@@ -50,4 +50,10 @@ _Generated: 2026-12-16T01:43:05.671Z_
 
 - **URL:** [https://www.westcompany.ro/cariere/#r-m-i-la-curent](https://www.westcompany.ro/cariere/#r-m-i-la-curent)
 - **Location:** România
+- **Status:** scraped
+
+### MUNCITOR NECALIFICAT LA DEMOLAREA CLADIRILOR, CAPTUSELI ZIDARIE, PLACI MOZAIC, FAIANTA, GRESIE, PARCHET
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3471431](https://mediere.anofm.ro/app/module/mediere/job/3471431)
+- **Location:** CRISENI
 - **Status:** scraped
