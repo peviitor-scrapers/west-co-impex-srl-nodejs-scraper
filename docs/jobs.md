@@ -10,47 +10,11 @@
 | Location | JUD. SĂLAJ, SAT CRIŞENI COM. CRIŞENI,  , NR.1 |
 | Website | [https://www.westcompany.ro](https://www.westcompany.ro) |
 | Careers | [https://www.westcompany.ro/cariere/](https://www.westcompany.ro/cariere/) |
-| Last Scraped | 2026-12-19 |
+| Last Scraped | 2026-12-20 |
 
-## Current Job Listings (7)
+## Current Job Listings (1)
 
-_Generated: 2026-12-19T11:13:08.443Z_
-
-### CONSTRUIEȘTE VIITORUL LA WEST&CO
-
-- **URL:** [https://www.westcompany.ro/cariere/#construie-te-viitorul-la-west-co](https://www.westcompany.ro/cariere/#construie-te-viitorul-la-west-co)
-- **Location:** România
-- **Status:** scraped
-
-### Inovaţie
-
-- **URL:** [https://www.westcompany.ro/cariere/#inova-ie](https://www.westcompany.ro/cariere/#inova-ie)
-- **Location:** România
-- **Status:** scraped
-
-### Măiestrie
-
-- **URL:** [https://www.westcompany.ro/cariere/#m-iestrie](https://www.westcompany.ro/cariere/#m-iestrie)
-- **Location:** România
-- **Status:** scraped
-
-### Sustenabilitate
-
-- **URL:** [https://www.westcompany.ro/cariere/#sustenabilitate](https://www.westcompany.ro/cariere/#sustenabilitate)
-- **Location:** România
-- **Status:** scraped
-
-### POSTURI DISPONIBILE
-
-- **URL:** [https://www.westcompany.ro/cariere/#posturi-disponibile](https://www.westcompany.ro/cariere/#posturi-disponibile)
-- **Location:** România
-- **Status:** scraped
-
-### RĂMÂI LA CURENT
-
-- **URL:** [https://www.westcompany.ro/cariere/#r-m-i-la-curent](https://www.westcompany.ro/cariere/#r-m-i-la-curent)
-- **Location:** România
-- **Status:** scraped
+_Generated: 2026-12-20T11:21:35.986Z_
 
 ### MUNCITOR NECALIFICAT LA DEMOLAREA CLADIRILOR, CAPTUSELI ZIDARIE, PLACI MOZAIC, FAIANTA, GRESIE, PARCHET
 
